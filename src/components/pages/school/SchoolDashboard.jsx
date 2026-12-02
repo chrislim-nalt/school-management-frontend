@@ -14,7 +14,7 @@ import {
   getRecentActivities
 } from "../../services/schoolService";
 import { useNavigate, Link } from "react-router-dom";
-import { PerformanceCharts, AttendanceCharts } from "./DashboardCharts";
+import { PerformanceCharts, AttendanceCharts } from "./DashboardChart";
 
 export default function SchoolDashboard() {
   const [loading, setLoading] = useState(true);
